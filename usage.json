@@ -1,0 +1,6 @@
+{
+  "harness": "Gemini CLI 0.72.1 (ACP)",
+  "note": "usage.json reads Claude Code / Codex logs only; these seats ran Gemini CLI on the free tier, so spend is reported in FACTORY.md ($0).",
+  "models": ["gemini-3.5-flash-lite (stages 1-3)", "gemini-flash-lite-latest (stage 4)"],
+  "cost_usd": 0
+}
